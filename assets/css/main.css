@@ -1,0 +1,34 @@
+:root{
+    --primaryColor:#ff206e;
+    --mainFont:"Open Sans", sans-serif;
+}
+ body{
+    font-family: var(--mainFont);
+ }
+
+.text__primary{
+   color: var(--primaryColor);
+}
+
+ .navbar  .nav-link
+{
+    color: #fff;
+}
+  .navbar .navbar-nav .nav-link.active, .navbar .navbar-nav .nav-link.show {
+    color: var(--primaryColor);
+ }
+
+ .hero{
+    height: calc(100vh - 56px);
+    background-image: url('../img/bghero.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+ }
+ .hero h1{
+   font-size: 48px;
+ }
+ .about{
+   background-image: url('../img/light_dot.jpg');
+ }
